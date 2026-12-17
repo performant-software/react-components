@@ -86,8 +86,8 @@ const UserDefinedFieldsForm: ComponentType<any> = (props: Props) => {
           key={index}
           label={field.column_name}
           required={field.required}
-          onChange={(e, { value }) => onChange(field, value)}
-          value={fieldValue || 0}
+          onChange={(e, { value }) => onChange(field, value === '' ? null : Number(value))}
+          value={fieldValue ?? ''}
           type='number'
         />
       );
