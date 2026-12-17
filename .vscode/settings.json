@@ -1,5 +1,8 @@
 {
   "typescript.validate.enable": false,
   "javascript.validate.enable": false,
-  "eslint.workingDirectories": ["."]
+  "eslint.workingDirectories": [
+    "."
+  ],
+  "editor.formatOnSave": false
 }
